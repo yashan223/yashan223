@@ -1,6 +1,11 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=61AFEF&center=true&vcenter=true&width=500&lines=Hi%2C+I'm+Yashan+Perera+%F0%9F%90%A7;wonder+how+you+got+here" alt="Typing Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=61AFEF&center=true&vcenter=true&width=500&lines=Hi%2C+I'm+Yashan+Perera+%F0%9F%90%A7" alt="Hi, I'm Yashan Perera" />
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=FFFFFF&center=true&vcenter=true&width=500&lines=wonder+how+you+got+here" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=000000&center=true&vcenter=true&width=500&lines=wonder+how+you+got+here" alt="wonder how you got here" />
+  </picture>
 
   <p>
     <b>DevOps Engineer</b> • <b>Cloud Developer</b> • <b>Linux Enthusiast</b>
