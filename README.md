@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./typing.svg" alt="Hi, I'm Yashan Perera. Wonder how you got here" />
+  <img src="./typing-black.svg" alt="Hi, I'm Yashan Perera. Wonder how you got here" />
 
   <p>
     <b>DevOps Engineer</b> • <b>Cloud Developer</b> • <b>Linux Enthusiast</b>
@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,aws,azure,gcp,cloudflare,linux,bash,jenkins,nginx,postgres,mysql,mongodb,redis,py,ts,js,dotnet,fastapi,express,git,github&perline=11" alt="DevOps Stack" />
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,cloudflare,linux,bash,jenkins,nginx,postgres,mysql,mongodb,redis,py,ts,js,dotnet,fastapi,express,git,github&perline=11" alt="DevOps Stack" />
   </a>
 </p>
 
