@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./typing-black.svg" alt="Hi, I'm Yashan Perera. Wonder how you got here" />
+  <img src="./typing.svg" alt="Hi, I'm Yashan Perera. Wonder how you got here" />
 
   <p>
     <b>DevOps Engineer</b> • <b>Cloud Developer</b> • <b>Linux Enthusiast</b>
