@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="50" viewBox="0 0 500 50">
   <style>
-    text { font: 600 30px 'Fira Code', Consolas, monospace; }
-    .name { fill: #61AFEF; }
-    .wonder { fill: #000000; }
-    @media (prefers-color-scheme: dark) { .wonder { fill: #FFFFFF; } }
+    text { font: 600 30px 'Fira Code', Consolas, monospace; fill: #000000; }
+    @media (prefers-color-scheme: dark) { text { fill: #FFFFFF; } }
   </style>
 
   <clipPath id="a">
@@ -19,6 +17,6 @@
     </rect>
   </clipPath>
 
-  <text class="name" x="35" y="35" textLength="430" clip-path="url(#a)">Hi, I'm Yashan Perera 🐧</text>
-  <text class="wonder" x="43" y="35" textLength="414" clip-path="url(#b)">wonder how you got here</text>
+  <text x="35" y="35" textLength="430" clip-path="url(#a)">Hi, I'm Yashan Perera 🐧</text>
+  <text x="43" y="35" textLength="414" clip-path="url(#b)">wonder how you got here</text>
 </svg>
